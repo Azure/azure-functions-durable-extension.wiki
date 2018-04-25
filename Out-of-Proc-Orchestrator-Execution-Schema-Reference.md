@@ -4,9 +4,9 @@ Out of proc orchestrator functions, such as those that run in Node.js, communica
 with the Functions host process and the Durable Functions extension by consuming
 a provided execution history and returning information about the orchestrator execution. If you are developing a library to write orchestrator functions
 in a language that the Azure Functions host runs out of process (ex. JavaScript/Node.js),
-an orchestrator execution's return value must conform to this schema. 
+an orchestrator execution's return value must conform to this schema. The JSON schema is at http://json.schemastore.org/host.
 
-The JSON schema is at http://json.schemastore.org/host.
+🚧 This schema is currently in **public preview** and subject to change. 🚧
 
 ## Sample orchestrator execution result
 The following sample JSON shows a sample execution result. All fields are required.
