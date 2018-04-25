@@ -1,5 +1,3 @@
-# Out of Proc Orchestrator Execution Schema Reference
-
 Out of proc orchestrator functions, such as those that run in Node.js, communicate
 with the Functions host process and the Durable Functions extension by consuming
 a provided execution history and returning information about the orchestrator execution. If you are developing a library to write orchestrator functions
