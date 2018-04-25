@@ -1,4 +1,4 @@
-Out of proc orchestrator functions, such as those that run in Node.js, communicate with the Functions host process and the Durable Functions extension by consuming a provided execution history and returning information about the orchestrator execution. If you are developing a library to write orchestrator functions in a language that the Azure Functions host runs out of process (ex. JavaScript/Node.js), an orchestrator execution's return value must conform to this schema. The JSON schema is at [http://json.schemastore.org/host](http://json.schemastore.org/host).
+Out-of-proc orchestrator functions, such as those that run in Node.js, communicate with the Functions host process and the Durable Functions extension by consuming a provided execution history and returning information about the orchestrator execution. If you are developing a library to write orchestrator functions in a language that the Azure Functions host runs out-of-proc (ex. JavaScript/Node.js), an orchestrator execution's return value must conform to this schema.
 
 🚧 This schema is currently in **public preview** and subject to change. 🚧
 
@@ -23,7 +23,7 @@ The following sample JSON shows a sample execution result. All fields are requir
         "isCanceled": false
       },
       {
-        "actionType": 6,
+        "actionType": "waitForExternalEvent",
         "externalEventName": "SmsChallengeResponse"
       }
     ]
@@ -36,9 +36,7 @@ The following sections of this article explain each top-level property.
 
 ## isDone
 
-Specifies whether this is the last execution of this orchestrator instance. When this value
-is `true`, the Durable Functions extension will consider the orchestration instance completed
-and will attempt to return the `output` value.
+Specifies whether this is the last execution of this orchestrator instance. When this value is `true`, the Durable Functions extension will consider the orchestration instance completed and will attempt to return the `output` value.
 
 ```json
 {
@@ -72,7 +70,7 @@ to the collection.
             "isCanceled": false
           },
           {
-            "actionType": 6,
+            "actionType": "waitForExternalEvent",
             "externalEventName": "SmsChallengeResponse"
           }
         ]
@@ -91,11 +89,11 @@ to the collection.
 
 ### Action Types
 
-|Action Type            |Accepted Values            |Required Fields                |
-|-----------------------|---------------------------|-------------------------------|
-|Call Activity          |`0`, `callActivity`        |actionType, functionName, input|
-|Create timer           |`5`, `createTimer`         |actionType, fireAt, isCanceled |
-|Wait for external event|`6`, `waitForExternalEvent`|actionType, externalEventName  |
+|Action Type            |Accepted Values              |Required Fields                |
+|-----------------------|-----------------------------|-------------------------------|
+|Call Activity          |`0`, `"callActivity"`        |actionType, functionName, input|
+|Create timer           |`5`, `"createTimer"`         |actionType, fireAt, isCanceled |
+|Wait for external event|`6`, `"waitForExternalEvent"`|actionType, externalEventName  |
 
 ## output
 
