@@ -4,7 +4,7 @@ A library's API should have parity with the [DurableOrchestrationContext](https:
 
 Also consider the naming conventions of your target language. The -Async suffix is a C# convention to indicate a method that returns an instance of .NET's [Task](https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=netframework-4.7.2) class, but JavaScript does not have this practice. Thus, the JavaScript library's version of `CallActivityAsync` is `callActivity`.
 
-🚧 This schema is currently in **public preview** and subject to change. 🚧
+This schema will be added to as new features are introduced to Durable Functions.
 
 ## Sample orchestrator execution result
 The following sample JSON shows a sample execution result. All fields are required.
@@ -51,7 +51,7 @@ Specifies whether this is the last execution of this orchestrator instance. When
 
 ## actions
 
-An ordered list of async actions the orchestrator function should perform. This list is append-only; that is, it
+An ordered list of async actions the orchestrator function should perform. This list is append-only; it
 must contain *all* scheduled async actions up to the latest requested work, even actions that have already
 been completed.
 
@@ -86,13 +86,13 @@ to the collection.
 |Property         |Description                                                                  |
 |-----------------|-----------------------------------------------------------------------------|
 |actionType       |The type of action to perform; e.g. CallActivityAsync                        |
+|externalEventName|The name of the event to wait for.                                           |
+|fireAt           |The time at which the timer should expire.                                   |
 |functionName     |The name of the orchestrator or activity function to run.                    |
 |input            |The JSON-serializable input to pass to the orchestrator or activity function.|
-|isCanceled       |*CreateTimer action only.* Whether the timer has been canceled.              |
-|fireAt           |The time at which the timer should expire.                                   |
-|externalEventName|The name of the event to wait for.                                           |
-|retryOptions     |The [RetryOptions](https://azure.github.io/azure-functions-durable-extension/api/Microsoft.Azure.WebJobs.RetryOptions.html) for an orchestrator or activity function call.|
 |instanceId       |A custom instance ID (if any) a sub-orchestrator should be instantiated with.|
+|isCanceled       |*CreateTimer action only.* Whether the timer has been canceled.              |
+|retryOptions     |The [RetryOptions](https://azure.github.io/azure-functions-durable-extension/api/Microsoft.Azure.WebJobs.RetryOptions.html) for an orchestrator or activity function call.|
 
 ### Action Types
 
@@ -108,7 +108,7 @@ to the collection.
 
 ## output
 
-The JSON-serializable value returned by the orchestrator instance on completing execution. 
+_Optional._ The JSON-serializable value returned by the orchestrator instance on completing execution. 
 
 ```json
 {
@@ -118,7 +118,7 @@ The JSON-serializable value returned by the orchestrator instance on completing 
 
 ## customStatus
 
-The JSON-serializable value set by a call to [DurableOrchestrationContext.SetCustomStatus](https://azure.github.io/azure-functions-durable-extension/api/Microsoft.Azure.WebJobs.DurableOrchestrationContext.html#Microsoft_Azure_WebJobs_DurableOrchestrationContext_SetCustomStatus_System_Object_).
+_Optional._ The JSON-serializable value set by a call to [DurableOrchestrationContext.SetCustomStatus](https://azure.github.io/azure-functions-durable-extension/api/Microsoft.Azure.WebJobs.DurableOrchestrationContext.html#Microsoft_Azure_WebJobs_DurableOrchestrationContext_SetCustomStatus_System_Object_).
 
 ```json
 {
@@ -128,3 +128,7 @@ The JSON-serializable value set by a call to [DurableOrchestrationContext.SetCus
     }
 }
 ```
+
+## error
+
+_Optional._ The stack trace of an unhandled exception thrown by the orchestrator.
