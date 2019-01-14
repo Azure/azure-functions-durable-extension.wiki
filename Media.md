@@ -1,17 +1,17 @@
-Welcome to the Durable Functions wiki! There's no real goal for this wiki yet so it just exists as a dumping ground for random information.
-
 ### Videos
-| Video | Date Published | Description | Duration |
-|-------|----------------|-------------|----------|
-| [Tuesdays with Corey, "Azure Functions. Durable Functions"](https://www.youtube.com/watch?v=raTQcyhJAlg) | 2018-02-06 | Corey Sanders, Director of Program Management on the Microsoft Azure Compute team sat down with Azure Functions / Azure Logic Apps PM Jeff Hollan to see what's new with durable functions. | 00:10:39 |
+* [Tuesdays with Corey, "Azure Functions. Durable Functions"](https://www.youtube.com/watch?v=raTQcyhJAlg):
+Corey Sanders, Corporate Vice President at Microsoft sat down with Azure Functions PM Jeff Hollan to see what's new with durable functions. **[Published on 2018-02-06, ~10 minutes]**
 
-### Articles
+### Articles (English)
 | Link | Author | Date Published |
 |------|--------|----------------|
+| [A Fairy Tale of F# and Durable Functions](https://mikhail.io/2018/12/fairy-tale-of-fsharp-and-durable-functions/) (and [Hacker News](https://news.ycombinator.com/item?id=18901460)) | [Mikhail Shilkov](https://twitter.com/MikhailShilkov) | 2018-12-20 |
+| [Answering the phone, functionally, again (F# workflow for working with Twilio)](https://blogs.conceptfirst.com/2018/12/14/answer-again.html) | [David Glassborow](https://twitter.com/davidglassborow) | 2018-12-14 |
+| [Making Sense of Azure Durable Functions](https://mikhail.io/2018/12/making-sense-of-azure-durable-functions/) | [Mikhail Shilkov](https://twitter.com/MikhailShilkov) | 2018-12-07 |
 | [The Case for Durable Workflows](http://markheath.net/post/the-case-for-durable-workflows) | [Mark Heath](https://twitter.com/mark_heath) | 2018-02-06 |
 | [Manage and Auto-scale your IoT solution with a predictable IoT Cloud](https://azure.microsoft.com/en-us/blog/iot-hub-dotnet-autoscale/) | [Steve Busby](https://twitter.com/BamaSteveB) | 2018-01-10 |
 
-### Japanese (日本語) Posts
+### Articles (Japanese / 日本語)
 | Link | Author | Date Published |
 |------|--------|----------------|
 |[Durable Functionsを使用したサンプル -リクエスト結果をWebHookで返答するサービスへの対応](http://tamafuyou.hatenablog.com/entry/durable_functions_sample_webhook)|[阿武野悠香](https://twitter.com/yu_ka1984)|2018-02-02|
