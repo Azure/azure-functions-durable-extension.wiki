@@ -1,3 +1,7 @@
+### Samples
+* [Serverless Trivia, using Durable Functions and the SignalR Service](https://github.com/anthonychu/serverless-trivia)
+* [Retrieve opened issue count on GitHub with Azure Durable Functions](https://github.com/Azure-Samples/durablefunctions-apiscraping-dotnet)
+
 ### Videos
 * [Tuesdays with Corey, "Azure Functions. Durable Functions"](https://www.youtube.com/watch?v=raTQcyhJAlg):
 Corey Sanders, Corporate Vice President at Microsoft sat down with Azure Functions PM Jeff Hollan to see what's new with durable functions. **[Published on 2018-02-06, ~10 minutes]**
@@ -6,8 +10,10 @@ Corey Sanders, Corporate Vice President at Microsoft sat down with Azure Functio
 | Link | Author | Date Published |
 |------|--------|----------------|
 | [A Fairy Tale of F# and Durable Functions](https://mikhail.io/2018/12/fairy-tale-of-fsharp-and-durable-functions/) (and [Hacker News](https://news.ycombinator.com/item?id=18901460)) | [Mikhail Shilkov](https://twitter.com/MikhailShilkov) | 2018-12-20 |
-| [Answering the phone, functionally, again (F# workflow for working with Twilio)](https://blogs.conceptfirst.com/2018/12/14/answer-again.html) | [David Glassborow](https://twitter.com/davidglassborow) | 2018-12-14 |
+| [Answering the phone, functionally, again](https://blogs.conceptfirst.com/2018/12/14/answer-again.html) (F# + Twilio) | [David Glassborow](https://twitter.com/davidglassborow) | 2018-12-14 |
 | [Making Sense of Azure Durable Functions](https://mikhail.io/2018/12/making-sense-of-azure-durable-functions/) | [Mikhail Shilkov](https://twitter.com/MikhailShilkov) | 2018-12-07 |
+| [What are Durable Functions?](https://css-tricks.com/what-are-durable-functions/) (JavaScript) | [Sarah Drasner](https://twitter.com/sarah_edo) | 2018-10-09 |
+| [Introduction to Azure Durable Functions](https://blogs.msdn.microsoft.com/dotnet/2018/09/05/introduction-to-azure-durable-functions/) | [Maxime Rouiller](https://twitter.com/MaximRouiller) | 2018-09-05 |
 | [The Case for Durable Workflows](http://markheath.net/post/the-case-for-durable-workflows) | [Mark Heath](https://twitter.com/mark_heath) | 2018-02-06 |
 | [Manage and Auto-scale your IoT solution with a predictable IoT Cloud](https://azure.microsoft.com/en-us/blog/iot-hub-dotnet-autoscale/) | [Steve Busby](https://twitter.com/BamaSteveB) | 2018-01-10 |
 
