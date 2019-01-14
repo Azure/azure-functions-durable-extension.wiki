@@ -6,6 +6,9 @@
 * [Tuesdays with Corey, "Azure Functions. Durable Functions"](https://www.youtube.com/watch?v=raTQcyhJAlg):
 Corey Sanders, Corporate Vice President at Microsoft sat down with Azure Functions PM Jeff Hollan to see what's new with durable functions. **[Published on 2018-02-06, ~10 minutes]**
 
+### Training
+* [Azure Durable Functions Fundamentals](https://www.pluralsight.com/courses/azure-durable-functions-fundamentals) (Pluralsight)
+
 ### Articles (English)
 | Link | Author | Date Published |
 |------|--------|----------------|
