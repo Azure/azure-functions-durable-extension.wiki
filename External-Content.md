@@ -12,6 +12,7 @@ Corey Sanders, Corporate Vice President at Microsoft sat down with Azure Functio
 ### Articles (English)
 | Link | Author | Date Published |
 |------|--------|----------------|
+| [Intro to Durable Functions in Node.js with PnPJs](https://simonagren.github.io/intro-durable/) | [Simon Ågren](https://twitter.com/agrenpoint) | 2019-01-25 |
 | [A Fairy Tale of F# and Durable Functions](https://mikhail.io/2018/12/fairy-tale-of-fsharp-and-durable-functions/) (and [Hacker News](https://news.ycombinator.com/item?id=18901460)) | [Mikhail Shilkov](https://twitter.com/MikhailShilkov) | 2018-12-20 |
 | [Answering the phone, functionally, again](https://blogs.conceptfirst.com/2018/12/14/answer-again.html) (F# + Twilio) | [David Glassborow](https://twitter.com/davidglassborow) | 2018-12-14 |
 | [Making Sense of Azure Durable Functions](https://mikhail.io/2018/12/making-sense-of-azure-durable-functions/) | [Mikhail Shilkov](https://twitter.com/MikhailShilkov) | 2018-12-07 |
