@@ -3,8 +3,10 @@
 * [Retrieve opened issue count on GitHub with Azure Durable Functions](https://github.com/Azure-Samples/durablefunctions-apiscraping-dotnet)
 
 ### Videos
-* [Tuesdays with Corey, "Azure Functions. Durable Functions"](https://www.youtube.com/watch?v=raTQcyhJAlg):
+* [.NET Conf 2018 | Azure Durable Functions for serverless .NET orchestration](https://www.youtube.com/watch?v=UQ4iBl7QMno): Durable Functions is a new open-source extension to Azure Functions that enables long running orchestrations and stateful processes to execute as serverless functions.  Learn how to write a durable functions, and patterns and best practices to write simple or complex stateful. **[Published on 2018-09-14, ~56 minutes]**
+* [Tuesdays with Corey | Azure Functions. Durable Functions](https://www.youtube.com/watch?v=raTQcyhJAlg):
 Corey Sanders, Corporate Vice President at Microsoft sat down with Azure Functions PM Jeff Hollan to see what's new with durable functions. **[Published on 2018-02-06, ~10 minutes]**
+* [Azure Friday | Durable Functions in Azure Functions](https://www.youtube.com/watch?v=lVwWlZ-4Nfs): Chris Gillum joins Scott Hanselman to discuss a new extension of Azure Functions known as Durable Functions. Durable Functions is a programming model for authoring stateful, reliable, and serverless function orchestrations using C# and async/await. **[Published on 2017-12-04, ~14 minutes]**
 
 ### Training
 * [Azure Durable Functions Fundamentals](https://www.pluralsight.com/courses/azure-durable-functions-fundamentals) (Pluralsight)
