@@ -27,6 +27,7 @@ Corey Sanders, Corporate Vice President at Microsoft sat down with Azure Functio
 ### Articles (Japanese / 日本語)
 | Link | Author | Date Published |
 |------|--------|----------------|
+|[Azure Durable Functionsでハマった話](https://himanago.hatenablog.com/entry/2019/03/07/034607) | [Kazuki Ota](https://twitter.com/okazuki) | 2019-03-07 |
 |[Google Home, Amazon Echo, LINE Clova クロス開発＆ Azure Durable Functions で時間のかかる処理を簡単に書く](https://www.slideshare.net/chomado/google-home-amazon-echo-line-clova-azure-durable-funcitons) | [千代田まどか (ちょまど)](https://twitter.com/chomado) | 2019-03-05 |
 |[Durable Functionsを使用したサンプル -リクエスト結果をWebHookで返答するサービスへの対応](http://tamafuyou.hatenablog.com/entry/durable_functions_sample_webhook)|[阿武野悠香](https://twitter.com/yu_ka1984)|2018-02-02|
 |[Durable Functionsで学ぶクラウドデザインパターン -Pipes and Filters Pattern](http://tamafuyou.hatenablog.com/entry/durable_functions_pipes_and_filters_pattern)|[阿武野悠香](https://twitter.com/yu_ka1984)|2018-01-23|
