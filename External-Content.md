@@ -1,7 +1,9 @@
 ### Samples
-* [Serverless Trivia, using Durable Functions and the SignalR Service](https://github.com/anthonychu/serverless-trivia)
-* [Retrieve opened issue count on GitHub with Azure Durable Functions](https://github.com/Azure-Samples/durablefunctions-apiscraping-dotnet)
-* [Video Processing Workflow](https://github.com/AzureForEducation/demo-videoprocessing)
+* [Serverless Trivia, using Durable Functions and the SignalR Service](https://github.com/anthonychu/serverless-trivia) (C#)
+* [Retrieve opened issue count on GitHub with Azure Durable Functions](https://github.com/Azure-Samples/durablefunctions-apiscraping-dotnet) (C#)
+* [Retrieve opened issue count on GitHub with Azure Durable Functions](https://github.com/Azure-Samples/durablefunctions-apiscraping-nodejs) (JavaScript)
+* [Serverless Map Reduce](https://github.com/Azure-Samples/durablefunctions-mapreduce-dotnet) (C#)
+* [Video Processing Workflow](https://github.com/AzureForEducation/demo-videoprocessing) (C#)
 
 ### Videos
 * [On .NET | Diving into Durable Entities](https://channel9.msdn.com/Shows/On-NET/Diving-into-Durable-Entities): Chris Gillum and Sebastian Burckhardt sit down with Jeremy to give us the rundown on Durable Entities. They talk about the differences compared to the actor model,  invoking entities via HTTP, and more. **[Published on 2019-09-17, ~23 minutes]**.
