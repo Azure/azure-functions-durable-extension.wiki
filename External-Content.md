@@ -4,6 +4,7 @@
 * [Video Processing Workflow](https://github.com/AzureForEducation/demo-videoprocessing)
 
 ### Videos
+* [On .NET | Diving into Durable Entities](https://channel9.msdn.com/Shows/On-NET/Diving-into-Durable-Entities): Chris Gillum and Sebastian Burckhardt sit down with Jeremy to give us the rundown on Durable Entities. They talk about the differences compared to the actor model,  invoking entities via HTTP, and more. **[Published on 2019-09-17, ~23 minutes]**.
 * [.NET Conf 2018 | Azure Durable Functions for serverless .NET orchestration](https://www.youtube.com/watch?v=UQ4iBl7QMno): Durable Functions is a new open-source extension to Azure Functions that enables long running orchestrations and stateful processes to execute as serverless functions.  Learn how to write a durable functions, and patterns and best practices to write simple or complex stateful. **[Published on 2018-09-14, ~56 minutes]**
 * [Tuesdays with Corey | Azure Functions. Durable Functions](https://www.youtube.com/watch?v=raTQcyhJAlg):
 Corey Sanders, Corporate Vice President at Microsoft sat down with Azure Functions PM Jeff Hollan to see what's new with durable functions. **[Published on 2018-02-06, ~10 minutes]**
